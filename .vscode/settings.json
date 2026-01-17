@@ -1,0 +1,27 @@
+{
+    "piny.project_settings": {
+        "open-pages": [
+            "pinyfakepage.html"
+        ],
+        "urls": {
+            "pinyfakepage.html": {
+                "open-page-views": [
+                    {
+                        "w": 480,
+                        "h": 0
+                    }
+                ]
+            }
+        },
+        "app-routes": {
+            "routes": [
+                "/",
+                "/dashboard/(overview)",
+                "/dashboard/customers",
+                "/dashboard/invoices",
+                "/dashboard/invoices/create"
+            ],
+            "current_route": "/dashboard/invoices"
+        }
+    }
+}
